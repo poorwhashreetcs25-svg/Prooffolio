@@ -41,7 +41,7 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    `git clone https://github.com/poorwhashreetcs25-svg/Prooffolio.git`
 2. Set up the backend dependencies:
    ```cmd
-   cd Prooffolio\backend
+   cd Prooffolio-main\backend
    python -m venv venv
    call venv\Scripts\activate
    python -m pip install -r requirements.txt
@@ -53,7 +53,7 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    ```
 5. In a second terminal, install and start the frontend:
    ```cmd
-   cd Prooffolio\frontend
+   cd Prooffolio-main\frontend
    npm install
    npm run dev
    ```
