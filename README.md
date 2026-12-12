@@ -37,21 +37,25 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
 | NETRA R | 7376251CS315 | Results Dashboard, Company Suggestions & Docs |
 
 ## How to Run
-1. Clone the repository:
-   `git clone https://github.com/poorwhashreetcs25-svg/Prooffolio.git`
+1. Clone the repository and open the project folder:
+   ```cmd
+   git clone https://github.com/poorwhashreetcs25-svg/Prooffolio.git
+   cd Prooffolio
+   ```
+   *(If you downloaded the ZIP instead, extract it and open the `Prooffolio-main` folder.)*
 2. Set up the backend dependencies (Python 3.10+ required):
    - **Windows (Command Prompt):**
      ```cmd
-     cd Prooffolio\backend
-     py -m venv venv
+     cd backend
+     "%LOCALAPPDATA%\Python\bin\python.exe" -m venv venv
      call venv\Scripts\activate
      python -m pip install --upgrade pip
      python -m pip install -r requirements.txt
      ```
-     *(If downloaded as a ZIP instead of `git clone`, use `Prooffolio-main\backend`. If `py` is unavailable, use `python -m venv venv` or `"%LOCALAPPDATA%\Python\bin\python.exe" -m venv venv`. Using `python -m pip` and `python -m uvicorn` avoids Windows Device Guard blocking `.exe` shims inside `venv\Scripts`.)*
+     *(If Python is installed in a different location or already on PATH, use `python -m venv venv` or `py -m venv venv`. Using `python -m pip` and `python -m uvicorn` avoids Windows Device Guard blocking `.exe` shims inside `venv\Scripts`.)*
    - **macOS / Linux:**
      ```bash
-     cd Prooffolio/backend
+     cd backend
      python3 -m venv venv
      source venv/bin/activate
      python -m pip install --upgrade pip
@@ -62,9 +66,9 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    ```cmd
    python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 3001
    ```
-5. In a second terminal, install and start the frontend (Node.js 18+ required):
+5. In a second terminal inside the project root (`Prooffolio` or `Prooffolio-main`), install and start the frontend (Node.js 18+ required):
    ```cmd
-   cd Prooffolio\frontend
+   cd frontend
    npm install
    npm run dev
    ```
