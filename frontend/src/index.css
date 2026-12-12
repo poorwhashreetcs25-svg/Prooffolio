@@ -156,7 +156,7 @@
   .flow-step p{font-size:0.85rem; color:var(--ink-soft);}
 
   /* ---------- assessment tool ---------- */
-  .tool{background:var(--ink); color:var(--paper); border-radius:8px; padding:0; overflow:hidden; position:relative;}
+  .tool{background:var(--ink); color:var(--paper); border-radius:8px; padding:0; overflow:visible; position:relative;}
   .tool-inner{padding:52px;}
   @media(max-width:700px){.tool-inner{padding:34px 22px;}}
   .tool-head{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:36px; gap:20px; flex-wrap:wrap;}
@@ -180,6 +180,41 @@
   .field-row{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
   @media(max-width:600px){.field-row{grid-template-columns:1fr;}}
   .helptext{font-size:0.8rem; color:#7C8B85; margin-top:6px;}
+
+  /* searchable combobox */
+  .combo-wrap{position:relative;}
+  .combo-wrap input{padding-right:38px;}
+  .combo-toggle{
+    position:absolute; right:0; top:0; bottom:0; width:36px;
+    background:transparent; border:none; color:var(--ink-faint);
+    cursor:pointer; font-size:0.85rem; display:flex; align-items:center; justify-content:center;
+    transition:color .15s;
+  }
+  .combo-toggle:hover{color:var(--verify-bright);}
+  .combo-menu{
+    position:absolute; left:0; right:0; top:calc(100% + 4px); z-index:40;
+    max-height:270px; overflow-y:auto;
+    background:var(--ink-2); border:1px solid rgba(47,174,130,0.4); border-radius:4px;
+    box-shadow:0 16px 36px rgba(0,0,0,0.45);
+    padding:6px 0;
+  }
+  .combo-group-label{
+    padding:8px 14px 4px;
+    font-family:'IBM Plex Mono'; font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--verify-bright); background:rgba(15,23,21,0.55);
+    position:sticky; top:0; backdrop-filter:blur(4px);
+  }
+  .combo-option{
+    display:block; width:100%; text-align:left; background:transparent; border:none;
+    padding:8px 14px; color:var(--paper); font-family:'IBM Plex Sans'; font-size:0.88rem;
+    cursor:pointer; transition:background .12s, color .12s;
+  }
+  .combo-option:hover, .combo-option.active{
+    background:rgba(47,174,130,0.16); color:var(--verify-bright);
+  }
+  .combo-empty{
+    padding:12px 14px; font-size:0.86rem; color:#B9C4BE;
+  }
 
   .step-actions{display:flex; justify-content:space-between; align-items:center; margin-top:32px; flex-wrap:wrap; gap:14px;}
   .btn-link{background:none; border:none; color:#B9C4BE; font-size:0.9rem; cursor:pointer; text-decoration:underline; text-underline-offset:3px;}

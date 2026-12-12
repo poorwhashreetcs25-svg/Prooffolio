@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { analyzeProfile } from "../api";
+import ComboInput from "./ComboInput";
 import Results from "./Results";
+import { EDUCATION_GROUPS, JOB_ROLE_GROUPS } from "../data/profileOptions";
 
 const TITLES = {
   1: ["Step 1 of 2 — Your profile", "This drives the gap analysis. Be as specific as your real resume would be."],
@@ -108,21 +110,23 @@ export default function VerifyTool() {
                 </div>
                 <div className="field">
                   <label>Target Role</label>
-                  <input
-                    type="text"
-                    placeholder="e.g. Backend Developer, Data Analyst"
+                  <ComboInput
+                    ariaLabel="Target Role"
+                    placeholder="Choose from list or type any role (e.g. Backend Developer)"
                     value={form.role}
-                    onChange={(e) => updateField("role", e.target.value)}
+                    onChange={(val) => updateField("role", val)}
+                    groups={JOB_ROLE_GROUPS}
                   />
                 </div>
               </div>
               <div className="field">
                 <label>Education</label>
-                <input
-                  type="text"
-                  placeholder="e.g. B.Tech CSE, final year, XYZ College"
+                <ComboInput
+                  ariaLabel="Education"
+                  placeholder="Choose from list or type your degree (e.g. B.Tech CSE, final year)"
                   value={form.edu}
-                  onChange={(e) => updateField("edu", e.target.value)}
+                  onChange={(val) => updateField("edu", val)}
+                  groups={EDUCATION_GROUPS}
                 />
               </div>
               <div className="field">

@@ -29,9 +29,9 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
 ## Team Members
 | Name | Roll Number | Role |
 |-----------------|--------------|-------------------------------------------------|
-| POORWHA SHREE T | 7376251CS332 | Team Lead, Backend & Gemini API Integration |
-| KARUNYA N | 7376252IT211 | Frontend Development (React & Vite) |
-| LEKASRI S | 7376252IT227 | UI/UX Design & Searchable Comboboxes |
+| Poorwha shree T | 7376251CS332 | Team Lead, Backend & Gemini API Integration |
+| Karunya N | 7376252IT211 | Frontend Development (React & Vite) |
+| Lekasri S | 7376252IT227 | UI/UX Design & Searchable Comboboxes |
 | JANATHUL AFRIN J | 7376251CS225 | Prompt Engineering & Skill Verification Logic |
 | SRIVARSHINI V | 7376251CS420 | API Testing, Fallbacks & Performance Tuning |
 | NETRA R | 7376251CS315 | Results Dashboard, Company Suggestions & Docs |
@@ -45,3 +45,16 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    python -m venv venv
    call venv\Scripts\activate
    pip install -r requirements.txt
+   ```
+3. Copy `backend\.env.example` to `backend\.env` and add your `GEMINI_API_KEY`.
+4. Start the FastAPI backend server:
+   ```cmd
+   python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 3001
+   ```
+5. In a second terminal, install and start the frontend:
+   ```cmd
+   cd proofolio-app\frontend
+   npm install
+   npm run dev
+   ```
+6. Open `http://localhost:5173` in your browser.

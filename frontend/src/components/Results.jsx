@@ -75,26 +75,34 @@ export default function Results({ report, name, role, onRestart }) {
           <div className="subhead-inline">Suggested target companies</div>
           <div className="career-grid" style={{ marginBottom: "20px" }}>
             {report.suggestedCompanies.map((comp, i) => (
-              <div className="career-card" key={i} style={{ display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+              <div
+                className="career-card"
+                key={i}
+                style={{ display: "flex", flexDirection: "column", justifyContent: "space-between" }}
+              >
                 <div>
                   <div className="role" style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{
-                      width: "24px",
-                      height: "24px",
-                      borderRadius: "50%",
-                      backgroundColor: "var(--verify-bright)",
-                      color: "#08120F",
-                      display: "inline-flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontWeight: "bold",
-                      fontSize: "0.8rem"
-                    }}>
+                    <span
+                      style={{
+                        width: "24px",
+                        height: "24px",
+                        borderRadius: "50%",
+                        backgroundColor: "var(--verify-bright)",
+                        color: "#08120F",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        fontWeight: "bold",
+                        fontSize: "0.8rem",
+                      }}
+                    >
                       {(comp.name || "C")[0].toUpperCase()}
                     </span>
                     {comp.name || ""}
                   </div>
-                  <div className="reason" style={{ marginTop: "10px", minHeight: "36px" }}>{comp.reason || ""}</div>
+                  <div className="reason" style={{ marginTop: "10px", minHeight: "36px" }}>
+                    {comp.reason || ""}
+                  </div>
                 </div>
               </div>
             ))}
