@@ -42,11 +42,11 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
 2. Set up the backend dependencies:
    ```cmd
    cd Prooffolio-main\backend
-   python -m venv venv
+   %LOCALAPPDATA%\Python\bin\python.exe
    call venv\Scripts\activate
    python -m pip install -r requirements.txt
    ```
-   *(If Windows shows "Python was not found", replace `python -m venv venv` with `"%LOCALAPPDATA%\Python\bin\python.exe" -m venv venv`, or turn off `python.exe` in **Settings → Apps → Advanced app settings → App execution aliases**.)*
+   
 3. Copy `backend\.env.example` to `backend\.env` and add your `GEMINI_API_KEY`.
 4. Start the FastAPI backend server:
    ```cmd
