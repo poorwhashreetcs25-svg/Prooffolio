@@ -29,9 +29,9 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
 ## Team Members
 | Name | Roll Number | Role |
 |-----------------|--------------|-------------------------------------------------|
-| Poorwha shree T | 7376251CS332 | Team Lead, Backend & Gemini API Integration |
-| Karunya N | 7376252IT211 | Frontend Development (React & Vite) |
-| Lekasri S | 7376252IT227 | UI/UX Design & Searchable Comboboxes |
+| POORWHA SHREE T | 7376251CS332 | Team Lead, Backend & Gemini API Integration |
+| KARUNYA N | 7376252IT211 | Frontend Development (React & Vite) |
+| LEKASRI S | 7376252IT227 | UI/UX Design & Searchable Comboboxes |
 | JANATHUL AFRIN J | 7376251CS225 | Prompt Engineering & Skill Verification Logic |
 | SRIVARSHINI V | 7376251CS420 | API Testing, Fallbacks & Performance Tuning |
 | NETRA R | 7376251CS315 | Results Dashboard, Company Suggestions & Docs |
