@@ -39,22 +39,32 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
 ## How to Run
 1. Clone the repository:
    `git clone https://github.com/poorwhashreetcs25-svg/Prooffolio.git`
-2. Set up the backend dependencies:
-   ```cmd
-   cd Prooffolio-main\backend
-   %LOCALAPPDATA%\Python\bin\python.exe
-   call venv\Scripts\activate
-   python -m pip install -r requirements.txt
-   ```
-   
-3. Copy `backend\.env.example` to `backend\.env` and add your `GEMINI_API_KEY`.
+2. Set up the backend dependencies (Python 3.10+ required):
+   - **Windows (Command Prompt):**
+     ```cmd
+     cd Prooffolio\backend
+     py -m venv venv
+     call venv\Scripts\activate
+     python -m pip install --upgrade pip
+     python -m pip install -r requirements.txt
+     ```
+     *(If downloaded as a ZIP instead of `git clone`, use `Prooffolio-main\backend`. If `py` is unavailable, use `python -m venv venv` or `"%LOCALAPPDATA%\Python\bin\python.exe" -m venv venv`. Using `python -m pip` and `python -m uvicorn` avoids Windows Device Guard blocking `.exe` shims inside `venv\Scripts`.)*
+   - **macOS / Linux:**
+     ```bash
+     cd Prooffolio/backend
+     python3 -m venv venv
+     source venv/bin/activate
+     python -m pip install --upgrade pip
+     python -m pip install -r requirements.txt
+     ```
+3. Copy `backend\.env.example` to `backend\.env` (`cp backend/.env.example backend/.env` on macOS/Linux) and add your `GEMINI_API_KEY`.
 4. Start the FastAPI backend server:
    ```cmd
    python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 3001
    ```
-5. In a second terminal, install and start the frontend:
+5. In a second terminal, install and start the frontend (Node.js 18+ required):
    ```cmd
-   cd Prooffolio-main\frontend
+   cd Prooffolio\frontend
    npm install
    npm run dev
    ```
