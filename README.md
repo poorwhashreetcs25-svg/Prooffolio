@@ -41,10 +41,10 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    `git clone https://github.com/poorwhashreetcs25-svg/Prooffolio.git`
 2. Set up the backend dependencies:
    ```cmd
-   cd proofolio-app\backend
+   cd Prooffolio\backend
    python -m venv venv
    call venv\Scripts\activate
-   pip install -r requirements.txt
+   python -m pip install -r requirements.txt
    ```
 3. Copy `backend\.env.example` to `backend\.env` and add your `GEMINI_API_KEY`.
 4. Start the FastAPI backend server:
@@ -53,7 +53,7 @@ ProofFolio is a full-stack web application that audits a candidate's real eviden
    ```
 5. In a second terminal, install and start the frontend:
    ```cmd
-   cd proofolio-app\frontend
+   cd Prooffolio\frontend
    npm install
    npm run dev
    ```
